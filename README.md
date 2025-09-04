@@ -27,3 +27,16 @@ To run the tests for the project, run the following command:
 ```bash
 npm test
 ```
+The About page (about.html) includes:
+
+An unordered list with:
+
+My Name
+
+Graduation date
+
+Current job info
+
+5+ CSS rules for styling
+
+To get to this about page, simply add /about.html to the end of your browser link on Live Preview.
